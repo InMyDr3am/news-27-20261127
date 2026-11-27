@@ -1,0 +1,26 @@
+{
+  "weekday": "Friday",
+  "date": "27 November 2026",
+  "tagline": "Black Friday",
+  "short": "Fri 27 Nov 2026 · stories as first reported that day",
+  "check": "each item comes from a report dated Friday 27 November 2026 in the sources checked; none predates it.",
+  "leads": [
+    { "region": "Europe", "icon": "ballot", "kicker": "EU budget", "headline": "EU leaders fail to agree the 2028–34 budget; Macron calls the proposed cuts a ‘strategic mistake’", "lat": 50.85, "lon": 4.35 },
+    { "region": "Europe", "icon": "shield", "kicker": "Estonia · Russia", "headline": "Estonia prepares to close all five road border crossings with Russia", "lat": 59.4, "lon": 24.7 },
+    { "region": "Europe", "icon": "shield", "kicker": "Latvia", "headline": "NATO jets scrambled after a drone briefly enters Latvian airspace", "lat": 56.9, "lon": 24.1 }
+  ],
+  "figures": [
+    { "big": "204bn", "text": "euros in proposed EU budget cuts that leaders could not agree on" },
+    { "big": "14", "text": "economies hit by new US tariffs that major economies reject" },
+    { "big": "13", "text": "Niger soldiers killed in an attack in the southwest" },
+    { "big": "24", "text": "people injured in a ferry collision near a Hong Kong oil depot" }
+  ],
+  "stories": [
+    { "region": "Middle East", "icon": "strike", "place": "Yemen", "lat": 15.4, "lon": 44.2, "text": "Houthis say an airstrike killed 11 people, including children" },
+    { "region": "Asia-Pacific", "icon": "ballot", "place": "Korea", "lat": 37.5, "lon": 127.0, "text": "South Korea returns six North Koreans after a boat rescue" },
+    { "region": "Asia-Pacific", "icon": "car", "place": "Hong Kong", "lat": 22.3, "lon": 114.2, "text": "Ferry collision near an oil depot injures 24" },
+    { "region": "Africa", "icon": "shield", "place": "Niger", "lat": 13.5, "lon": 2.1, "text": "13 soldiers die in an attack in the southwest" },
+    { "region": "Americas", "icon": "cart", "place": "United States", "lat": 40.7, "lon": -74.0, "text": "Black Friday sales open after a stormy Thanksgiving" },
+    { "region": "World & science", "icon": "ball", "place": "Istanbul", "lat": 41.0, "lon": 29.0, "text": "Beşiktaş beat Hapoel Beer-Sheva 2-1 after a match suspended over police-fan clashes" }
+  ]
+}
