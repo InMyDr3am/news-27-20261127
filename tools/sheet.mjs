@@ -64,7 +64,7 @@ export function buildSheet(day, geo) {
     <div class="card">
       <div class="num" style="background:${REGIONS[s.region]}">${s.n}</div>
       <div class="ic">${glyph(s.icon, 17, REGIONS[s.region])}</div>
-      <div class="tx"><div class="hd">${esc(s.text)}</div><div class="pl">${esc(s.place)}</div></div>
+      <div class="tx"><div class="hd">${esc(s.text)}</div><div class="pl">${esc(s.place)}${s.sure ? ` <span class="sure">${esc(s.sure)}</span>` : ''}</div></div>
     </div>`).join('');
 
   const sparse = stories.length < 14;
@@ -103,6 +103,9 @@ export function buildSheet(day, geo) {
   .sparse .hd{font-size:18px;line-height:1.25}
   .sparse .pl{font-size:13.5px;margin-top:4px}
   .sparse .num{width:24px;height:24px;font-size:13px;line-height:24px}
+  .sure{font:700 9px/1 "Segoe UI";letter-spacing:.8px;background:#2f5d3a;color:#fff;padding:2px 5px;border-radius:2px;font-style:normal;margin-left:4px;vertical-align:1px}
+  .dc{position:absolute;left:14px;right:14px;bottom:34px;background:#fff;border:1px solid #b5402b;border-left:5px solid #b5402b;padding:6px 10px;font-size:11.5px;line-height:1.35}
+  .dc b{color:#b5402b;letter-spacing:1px;font-size:11px;margin-right:6px}
   .foot{position:absolute;left:0;right:0;bottom:0;height:26px;background:${INK};color:#e8e4da;font-size:11.5px;display:flex;align-items:center;justify-content:space-between;padding:0 18px}
   .foot b{color:#f2b84b}
   </style></head><body>
@@ -117,6 +120,7 @@ export function buildSheet(day, geo) {
   </div>
   <div class="legend">${legend}</div>
   <div class="grid${sparse ? ' sparse' : ''}">${cards}</div>
+  ${day.left_out?.length ? `<div class="dc"><b>DATE CHECK</b>Left out, these happened on an earlier day: ${day.left_out.map(esc).join(' · ')}.</div>` : ''}
   <div class="foot"><span><b>Date check:</b> ${esc(day.check)}</span><span>${esc(day.short)}</span></div>
   </body></html>`;
 }
